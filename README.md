@@ -1,5 +1,10 @@
 # Grid Bot
 
+<!-- portfolio-context -->
+**Research track — Applied research.** Grid-strategy execution and controlled paper-simulation experiments. [Research index](https://github.com/adityamourya-hub).
+<!-- /portfolio-context -->
+
+
 Automates a grid trading strategy for crypto
 
 # Demo: paper run (no exchange, no keys, no real orders)
